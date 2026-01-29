@@ -20,3 +20,5 @@ The goal is to trigger workflows when Pull Requests change state (opened, ready 
 3. Observe the webhook event being received by n8n
 
 This README exists mainly to enable PR creation and iteration.
+
+This change is committed to test the GitHub → n8n integration.
